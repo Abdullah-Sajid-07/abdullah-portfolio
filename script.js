@@ -15,5 +15,3 @@ navLinks.querySelectorAll('a').forEach((link) => {
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
-
-// Replace hello@example.com with your preferred public contact email when ready.
